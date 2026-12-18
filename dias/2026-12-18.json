@@ -1,0 +1,104 @@
+{
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18T06:46:36Z",
+ "n": 13,
+ "que_prueba_esto": "La fecha del COMMIT que contiene este fichero, registrada por GitHub al recibir el push, fija el limite superior: estos registros, con estos sha256, existian ya entonces. El nombre del fichero es la fecha de la OBSERVACION, que no esta probada por si sola. Los registros con via=\"wayback\" tienen ademas fecha certificada por el Internet Archive, que es independiente de nosotros.",
+ "raiz_sha256": "a490d1a5680ffd858078384a86e10e34451733e593abaa5245c6abf15702be50",
+ "registros": [
+  {
+   "id": "seur_tasa_energia",
+   "ok": false,
+   "ts": "2026-12-18T06:43:52Z",
+   "url": "https://www.seur.com/es/tasa-de-energia/"
+  },
+  {
+   "id": "seur_cargo_combustible",
+   "ok": false,
+   "ts": "2026-12-18T06:44:04Z",
+   "url": "https://www.seur.com/es/empresas/servicios-disponibles/transporte-nacional/cargo-por-combustible/"
+  },
+  {
+   "id": "seur_suplementos",
+   "ok": false,
+   "ts": "2026-12-18T06:44:17Z",
+   "url": "https://www.seur.com/es/empresas/servicios-disponibles/transporte-nacional/suplementos-en-el-precio-de-tu-envio/"
+  },
+  {
+   "id": "correosexpress_faq",
+   "ok": false,
+   "ts": "2026-12-18T06:44:29Z",
+   "url": "https://www.correosexpress.es/es/atencion-al-cliente/preguntas-frecuentes"
+  },
+  {
+   "bytes": 53600,
+   "id": "mrw_suplemento",
+   "ok": true,
+   "sha256": "b78689acf4d7d818a9adb7945c0c58c37a7db71c8d854368d3e1056777c00962",
+   "ts": "2026-12-18T06:44:41Z",
+   "url": "https://www.mrw.es/servicios_transporte_urgente/mrw_suplemento_combustible.asp"
+  },
+  {
+   "bytes": 114129,
+   "id": "gls_info_clientes",
+   "ok": true,
+   "sha256": "f82373ab0f4e39ec2e2a059f66acaf0061b8b8a38f66245b0b579d6b8059a180",
+   "ts": "2026-12-18T06:44:55Z",
+   "url": "https://gls-group.com/ES/es/enviar-paquetes/informacion-para-clientes/"
+  },
+  {
+   "bytes": 35005,
+   "id": "tnt_fuel_europa",
+   "ok": true,
+   "sha256": "4b7659c18ea5bb946bc43ab1783b4692c2c3979348c448e0dd1ccc9e79fbcaf6",
+   "ts": "2026-12-18T06:45:08Z",
+   "url": "https://www.tnt.com/express/es_es/site/servicios-de-envio/fuel-surcharges-europe.html"
+  },
+  {
+   "bytes": 112241,
+   "id": "ue_boletin_petroleo",
+   "ok": true,
+   "sha256": "5cf38a7e4a6282be9d166957359b65acbd31ec72e0e74e74928967ad5b833847",
+   "ts": "2026-12-18T06:45:20Z",
+   "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en"
+  },
+  {
+   "bytes": 96005,
+   "id": "ups_tabla_pdf",
+   "ok": true,
+   "sha256": "5567fa855be9d3293b69ecb57ed8927fc3bb5b841bc5571bad0b524c36689371",
+   "ts": "2026-12-18T06:45:32Z",
+   "url": "https://www.ups.com/assets/resources/webcontent/es_ES/fuel_surcharge_es.pdf"
+  },
+  {
+   "bytes": 16932,
+   "id": "ue_semanal_con_impuestos",
+   "ok": true,
+   "sha256": "4f3c107c5b7bc117239e86d7d8d3f4870e137fea8e6d44810eb5e219f50f0d8e",
+   "ts": "2026-12-18T06:45:45Z",
+   "url": "https://energy.ec.europa.eu/document/download/264c2d0f-f161-4ea3-a777-78faae59bea0_en"
+  },
+  {
+   "bytes": 132608,
+   "id": "eia_queroseno_usgc",
+   "ok": true,
+   "sha256": "2e3caefcd643acd0bc5a0e54a90e869dfa545d8e361d5ce0cfc755d5a24cbe02",
+   "ts": "2026-12-18T06:45:57Z",
+   "url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPJK_PF4_RGC_DPGw.xls"
+  },
+  {
+   "bytes": 166904,
+   "id": "miteco_informes_mensuales",
+   "ok": true,
+   "sha256": "6e3518513770ce9728673a23e79f01041d317bc13a508b0f010be6684d8bd5ca",
+   "ts": "2026-12-18T06:46:09Z",
+   "url": "https://www.miteco.gob.es/es/energia/hidrocarburos-nuevos-combustibles/petroleo/informes/informes-mensuales.html"
+  },
+  {
+   "id": "dhl_ecommerce_fuel",
+   "ok": false,
+   "ts": "2026-12-18T06:46:21Z",
+   "url": "https://www.dhl.com/es-es/ecommerce/home/business-to-business-shipments/custom-solutions/fuel-surcharge.html",
+   "via": "lxc120/curl"
+  }
+ ]
+}
