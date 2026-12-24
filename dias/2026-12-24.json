@@ -1,0 +1,112 @@
+{
+ "fecha": "2026-12-24",
+ "generado": "2026-12-24T06:37:55Z",
+ "n": 14,
+ "que_prueba_esto": "La fecha del COMMIT que contiene este fichero, registrada por GitHub al recibir el push, fija el limite superior: estos registros, con estos sha256, existian ya entonces. El nombre del fichero es la fecha de la OBSERVACION, que no esta probada por si sola. Los registros con via=\"wayback\" tienen ademas fecha certificada por el Internet Archive, que es independiente de nosotros.",
+ "raiz_sha256": "e4b9df1092ef3326c038ae9dbe22e6a5d7ed6a1695346da4fec9b2ddb066462f",
+ "registros": [
+  {
+   "id": "seur_tasa_energia",
+   "ok": false,
+   "ts": "2026-12-24T06:35:00Z",
+   "url": "https://www.seur.com/es/tasa-de-energia/"
+  },
+  {
+   "id": "seur_cargo_combustible",
+   "ok": false,
+   "ts": "2026-12-24T06:35:12Z",
+   "url": "https://www.seur.com/es/empresas/servicios-disponibles/transporte-nacional/cargo-por-combustible/"
+  },
+  {
+   "id": "seur_suplementos",
+   "ok": false,
+   "ts": "2026-12-24T06:35:24Z",
+   "url": "https://www.seur.com/es/empresas/servicios-disponibles/transporte-nacional/suplementos-en-el-precio-de-tu-envio/"
+  },
+  {
+   "id": "correosexpress_faq",
+   "ok": false,
+   "ts": "2026-12-24T06:35:36Z",
+   "url": "https://www.correosexpress.es/es/atencion-al-cliente/preguntas-frecuentes"
+  },
+  {
+   "bytes": 53878,
+   "id": "mrw_suplemento",
+   "ok": true,
+   "sha256": "954dfe1dac74131376f9a77d746c7668e017384e4e7e96705b40c0bbb242f6a0",
+   "ts": "2026-12-24T06:35:48Z",
+   "url": "https://www.mrw.es/servicios_transporte_urgente/mrw_suplemento_combustible.asp"
+  },
+  {
+   "bytes": 114077,
+   "id": "gls_info_clientes",
+   "ok": true,
+   "sha256": "9aa564a792da68ed0feaa4e85893b5745c7c761851d0d4046ca9ab1e3b8e65bc",
+   "ts": "2026-12-24T06:36:01Z",
+   "url": "https://gls-group.com/ES/es/enviar-paquetes/informacion-para-clientes/"
+  },
+  {
+   "bytes": 35005,
+   "id": "tnt_fuel_europa",
+   "ok": true,
+   "sha256": "4b7659c18ea5bb946bc43ab1783b4692c2c3979348c448e0dd1ccc9e79fbcaf6",
+   "ts": "2026-12-24T06:36:13Z",
+   "url": "https://www.tnt.com/express/es_es/site/servicios-de-envio/fuel-surcharges-europe.html"
+  },
+  {
+   "bytes": 112271,
+   "id": "ue_boletin_petroleo",
+   "ok": true,
+   "sha256": "394e0423880b04297fb5b1f29b033d31ebe99c037cc25a5f8bc74610cafbc987",
+   "ts": "2026-12-24T06:36:25Z",
+   "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en"
+  },
+  {
+   "bytes": 96005,
+   "id": "ups_tabla_pdf",
+   "ok": true,
+   "sha256": "5567fa855be9d3293b69ecb57ed8927fc3bb5b841bc5571bad0b524c36689371",
+   "ts": "2026-12-24T06:36:38Z",
+   "url": "https://www.ups.com/assets/resources/webcontent/es_ES/fuel_surcharge_es.pdf"
+  },
+  {
+   "bytes": 16924,
+   "id": "ue_semanal_con_impuestos",
+   "ok": true,
+   "sha256": "111bffff2c31198385f89dd7806a3fce05cc59c959b6cb069bea6aa5ff956bb6",
+   "ts": "2026-12-24T06:36:50Z",
+   "url": "https://energy.ec.europa.eu/document/download/264c2d0f-f161-4ea3-a777-78faae59bea0_en"
+  },
+  {
+   "bytes": 4532198,
+   "id": "ue_historico_precios",
+   "ok": true,
+   "sha256": "d9f0a073611d8f84ba981e91bf9aee9ab58700b0e9dfc5d7badc383df95ddaa9",
+   "ts": "2026-12-24T06:37:02Z",
+   "url": "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en"
+  },
+  {
+   "bytes": 132608,
+   "id": "eia_queroseno_usgc",
+   "ok": true,
+   "sha256": "010c44cf018af82d6135bbc46bf9716e5a1db85ed54193dc77998d9fbc291cf1",
+   "ts": "2026-12-24T06:37:15Z",
+   "url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPJK_PF4_RGC_DPGw.xls"
+  },
+  {
+   "bytes": 166904,
+   "id": "miteco_informes_mensuales",
+   "ok": true,
+   "sha256": "6aa405bf6373241209d39089adfc6ac4f607ec79ce8a3c60c334193b032bbff7",
+   "ts": "2026-12-24T06:37:27Z",
+   "url": "https://www.miteco.gob.es/es/energia/hidrocarburos-nuevos-combustibles/petroleo/informes/informes-mensuales.html"
+  },
+  {
+   "id": "dhl_ecommerce_fuel",
+   "ok": false,
+   "ts": "2026-12-24T06:37:39Z",
+   "url": "https://www.dhl.com/es-es/ecommerce/home/business-to-business-shipments/custom-solutions/fuel-surcharge.html",
+   "via": "lxc120/curl"
+  }
+ ]
+}
